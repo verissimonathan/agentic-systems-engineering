@@ -1,5 +1,7 @@
 # Engenharia de agentes de IA
 
+[English edition · Course, workshop and study guide](en/README.md)
+
 **Curso em português · V2 · 14 módulos · 56 aulas · 31 laboratórios interativos**
 
 Como um agente retoma uma tarefa interrompida sem enviar o mesmo relatório duas vezes? Como decide quais memórias pode usar? O que acontece quando o próprio agente chama outro programa de IA, como Claude Code ou Codex?
@@ -17,6 +19,8 @@ Este curso acompanha uma execução no **Agentic Chat** para responder a essas p
 3. Antes de mexer nos controles de um laboratório, anote sua previsão. Compare o resultado com os trechos de TypeScript incluídos na aula.
 4. Resolva o exercício, confira a solução comentada e marque a aula como concluída. Volte aos 56 flashcards para revisar.
 5. Nas aulas 53 a 56, execute o projeto em Python e estenda a implementação com os testes de aceite.
+
+Para estudar em inglês, abra **en/index.html**. Mantenha as pastas juntas para usar o seletor de idioma na mesma aula. Cada idioma guarda progresso e notas separadamente. O projeto em inglês está em [en/ada.py](en/ada.py).
 
 O HTML funciona **offline**, sem servidor, conta de IA ou instalação de pacotes. Os links para o GitHub, artigos e documentação exigem internet. As referências ao repositório privado de origem também exigem acesso a ele.
 
